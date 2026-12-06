@@ -1,0 +1,11 @@
+# Gizli degerler - repoya girmemeli
+.env
+.env.*
+!.env.example
+
+# Bagimliliklar ve derleme ciktilari
+node_modules/
+dist/
+
+# Yerel veritabani dosyalari
+*.sqlite
